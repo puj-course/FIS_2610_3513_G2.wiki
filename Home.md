@@ -82,21 +82,3 @@ This project was developed by **JSAG Solutions**.
 ## 📌 Final Note
 
 RecetaYa encourages smarter cooking habits by helping users make the most out of what they already have — especially when time, money, and ingredients are limited.
-
-
-_Oh, but before you dive in…_
-
-Let us introduce:
-
-## **OUR TEAM**
-
-- Alejandro Corredor  
-- Germán Rodríguez  
-- Juan Pablo Sánchez  
-- Salomé Ávila  
-
-And last but not least
-
-## **THE COMPANY**
-
-This project was developed by **JSAC Solutions**
