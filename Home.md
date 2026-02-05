@@ -21,6 +21,8 @@ Let us introduce:
 - Juan Pablo Sánchez  
 - Salomé Ávila  
 
+And last but not least
+
 ## **THE COMPANY**
 
 This project was developed by **JSAC Solutions**
