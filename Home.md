@@ -7,7 +7,8 @@ _Have you ever wanted to cook something nice on a student budget?_
 _or..._
 _Ever looked up a recipe and realized you’re missing ingredients?_
 ***
-No worries!. We, **JSACSolutions**, will help you make the most of what you already have.
+
+No worries!. We help you make the most of what you already have.
 
 _Oh, but before you dive in…_
 
@@ -20,5 +21,6 @@ Let us introduce:
 - Juan Pablo Sánchez  
 - Salomé Ávila  
 
+## **THE COMPANY**
 
-
+This project was developed by **JSAC Solutions**
