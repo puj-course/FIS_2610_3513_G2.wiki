@@ -2,8 +2,7 @@
 
 # Presenting... RecetaYa!
 <p align="center">
-<img width="256" height="256" alt="logoRecetasYa" src="https://github.com/user-attachments/assets/33cd7178-7225-437a-8ef6-7e3f67e92575" />
-</p>
+<img width="256" height="256" alt="logo_recetaya2" src="https://github.com/user-attachments/assets/e3ec51c9-5e05-42ed-ac48-87d7e93b0ffb" /></p>
 
 _*Have you ever wanted to cook something nice on a student budget?*_  
 
