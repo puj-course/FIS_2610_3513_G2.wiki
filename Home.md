@@ -18,9 +18,6 @@ It focuses on a very common situation: having food available but not knowing wha
 </p>
 
 ---
-# Contents
-
----
 # 1. Project Overview
 
 ## 1.1 💭 Objectives
