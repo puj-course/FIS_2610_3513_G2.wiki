@@ -58,10 +58,8 @@ It adapts recipe suggestions to the ingredients the user actually has, offering 
 **The team behind RecetaYa:**
 
 - Alejandro Corredor (Progamador Back-end)
-- Germán Rodríguez  (Diseñador gráfico)
-- Juan Pablo Sánchez  (Programador front-end)
 - Salomé Ávila  (Director / Programador back-end)
 
 ## 1.7 🛠️ Development
 
-This project was developed by **JSAG Solutions**.
+This project was developed by **Chud team**.
